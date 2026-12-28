@@ -1,0 +1,47 @@
+name: Lean 4 & Python Verification CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  lean-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan & pinned Lean 4 toolchain
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Fetch Mathlib prebuilt cache
+        working-directory: lean
+        run: lake exe cache get
+
+      - name: Build M1SpecAKS library and verify axioms
+        working-directory: lean
+        run: |
+          lake build && lake env lean -DwarningAsError=true M1SpecAKS/VerifyAxioms.lean
+
+  python-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install numerical dependencies
+        run: python -m pip install --upgrade pip numpy scipy
+
+      - name: Run deterministic certification & manuscript parity verification
+        run: |
+          python -B -W error scripts/certify_m1_spec_aks.py --no-write
+          python -B -W error scripts/verify_paper_tables.py

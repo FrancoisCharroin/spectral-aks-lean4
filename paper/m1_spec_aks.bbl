@@ -1,0 +1,137 @@
+\begin{thebibliography}{10}
+
+\bibitem{AKS08}
+N.~Alon, M.~Krivelevich, and B.~Sudakov.
+\newblock Large nearly regular induced subgraphs.
+\newblock {\em SIAM J. Discrete Math.}, 22(4):1325--1337, 2008.
+\newblock arXiv:0710.2106.
+
+\bibitem{Cha26sp}
+F.~Charroin.
+\newblock Breaking the $\varepsilon^2$ barrier for almost-regular induced subgraphs via one-sided spectral control.
+\newblock Earlier unilateral spectral draft (Lean~4 verified; unilateral spectral exponent strictly superseded by the present manuscript), Dec. 2026.
+
+\bibitem{Cha26}
+F.~Charroin.
+\newblock Removing the logarithmic factor from almost-regular induced subgraphs: sharp constants, variational regularization, and a graphon barrier.
+\newblock Companion manuscript (general-graph almost-regular subgraphs, Lean~4 verified), Dec. 2026.
+
+\bibitem{Cha26hyp}
+F.~Charroin.
+\newblock Two-sided and one-sided link-spectral almost-regular induced subhypergraphs.
+\newblock Companion manuscript (uniform hypergraphs, Lean~4 verified), Dec. 2026.
+
+\bibitem{Cha26ub}
+F.~Charroin.
+\newblock Universal rank-$1$ upper bounds for nearly regular induced subgraphs: simultaneous improvement over {Alon--Krivelevich--Sudakov} and graphon variational structure.
+\newblock Companion manuscript (upper bounds and graphon structure, Lean~4 verified), Dec. 2026.
+
+\bibitem{CG98}
+F.~R.~K. Chung and R.~L. Graham.
+\newblock {\em {Erd\H{o}s} on Graphs: His Legacy of Unsolved Problems}.
+\newblock A. K. Peters, Wellesley, MA, 1998.
+
+\bibitem{CGW89}
+F.~R.~K. Chung, R.~L. Graham, and R.~M. Wilson.
+\newblock Quasi-random graphs.
+\newblock {\em Combinatorica}, 9(4):345--362, 1989.
+
+\bibitem{dMU21}
+L.~de~Moura and S.~Ullrich.
+\newblock The {Lean 4} theorem prover and programming language.
+\newblock In {\em Automated Deduction -- CADE 28}, volume 12699 of {\em Lecture Notes in Comput. Sci.}, pages 625--635. Springer, 2021.
+
+\bibitem{Dys26}
+P.~W. Dyson.
+\newblock Upper bounds for {Ramsey} numbers for regular induced subgraphs of order six.
+\newblock Preprint, arXiv:2612.14762, Dec. 2026.
+
+\bibitem{DM26}
+P.~W. Dyson and B.~D. McKay.
+\newblock Ramsey numbers for regular induced subgraphs.
+\newblock Preprint, arXiv:2604.08215, 2026.
+
+\bibitem{Erd92}
+P.~Erd\H{o}s.
+\newblock On some of my favourite problems in various branches of combinatorics.
+\newblock In {\em Fourth Czechoslovakian Symposium on Combinatorics, Graphs and Complexity (Prachatice, 1990)}, volume~51 of {\em Ann. Discrete Math.}, pages 69--79. North-Holland, Amsterdam, 1992.
+
+\bibitem{FMRS95}
+S.~Fajtlowicz, T.~McColgan, T.~J. Reid, and W.~Staton.
+\newblock Ramsey numbers for induced regular subgraphs.
+\newblock {\em Ars Combin.}, 39:149--154, 1995.
+
+\bibitem{Hoe63}
+W.~Hoeffding.
+\newblock Probability inequalities for sums of bounded random variables.
+\newblock {\em J. Amer. Statist. Assoc.}, 58(301):13--30, 1963.
+
+\bibitem{HHKK26}
+W.~Howe, G.~Huffman, J.~Kohlmeyer, and L.~Kruer.
+\newblock Induced regular subgraphs of superlogarithmic order.
+\newblock Lean~4 kernel-verified proof (\texttt{Erdos82.erdos\_82}) on \texttt{conjectures.io}, accepted December~12, 2026 (strictly qualitative; no explicit quantitative rate), Dec. 2026.
+
+\bibitem{JS23}
+O.~Janzer and B.~Sudakov.
+\newblock Resolution of the {Erd\H{o}s--Sauer} problem on regular subgraphs.
+\newblock {\em Forum Math. Pi}, 11:e19, 2023.
+\newblock arXiv:2204.12455.
+
+\bibitem{JST24}
+O.~Janzer, B.~Sudakov, and I.~Tomon.
+\newblock Regular subgraphs of linear hypergraphs.
+\newblock {\em Int. Math. Res. Not. IMRN}, 2024(17):12366--12381, 2024.
+\newblock arXiv:2208.10457.
+
+\bibitem{KS06}
+M.~Krivelevich and B.~Sudakov.
+\newblock Pseudo-random graphs.
+\newblock In {\em More Sets, Graphs and Numbers}, volume~15 of {\em Bolyai Soc. Math. Stud.}, pages 199--262. Springer, Berlin, 2006.
+
+\bibitem{KSW11}
+M.~Krivelevich, B.~Sudakov, and N.~Wormald.
+\newblock Regular induced subgraphs of a random graph.
+\newblock {\em Random Structures Algorithms}, 38(3):235--250, 2011.
+\newblock arXiv:0808.2023.
+
+\bibitem{Lev26}
+A.~E. Levy.
+\newblock The lower-bound problem for regular induced subgraphs of type-based random graphs.
+\newblock Preprint, arXiv:2608.08169, Aug. 2026.
+
+\bibitem{Lov12}
+L.~Lov\'{a}sz.
+\newblock {\em Large Networks and Graph Limits}, volume~60 of {\em Amer. Math. Soc. Colloq. Publ.}
+\newblock American Mathematical Society, Providence, RI, 2012.
+
+\bibitem{NSS23}
+T.~H. Nguyen, A.~Scott, and P.~Seymour.
+\newblock Induced subgraph density. {VI}. {Bounded} {VC}-dimension.
+\newblock Preprint, arXiv:2312.15572, Dec. 2023.
+
+\bibitem{Pal33}
+R.~E. A.~C. Paley.
+\newblock On orthogonal matrices.
+\newblock {\em J. Math. Phys.}, 12:311--320, 1933.
+
+\bibitem{RHdQ26}
+A.~F. Ramos, D.~B. Hulak, and R.~J. G.~B. de~Queiroz.
+\newblock Pair-trace absorption certificates for regular induced subgraphs.
+\newblock Preprint, arXiv:2604.23882, Apr. 2026.
+
+\bibitem{SWZ26}
+S.~Sun, Y.~Wang, and J.~Zeng.
+\newblock A single-exponential {Erd\H{o}s--Hajnal} bound for graphs of bounded {VC}-dimension.
+\newblock Preprint, arXiv:2607.09049, July 2026.
+
+\bibitem{Mathlib20}
+{The mathlib Community}.
+\newblock The {Lean} mathematical library.
+\newblock In {\em Proceedings of the 9th ACM SIGPLAN International Conference on Certified Programs and Proofs (CPP '20)}, pages 367--381, New York, 2020. ACM.
+
+\bibitem{Tur41}
+P.~Tur\'{a}n.
+\newblock Egy gr\'{a}felm\'{e}leti sz\'{e}ls{\H{o}}\'{e}rt\'{e}kfeladatr\'{o}l.
+\newblock {\em Mat. Fiz. Lapok}, 48:436--452, 1941.
+
+\end{thebibliography}
