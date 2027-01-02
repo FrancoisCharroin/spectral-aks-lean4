@@ -913,16 +913,16 @@ def run_decoupled_peeling(
         D_final = D_r
 
         stop_tol = max(1e-7, 10.0 * math.sqrt(max(rel_gap, 0.0)))
-        if mu > 0.0 and max_d <= (1.0 + eps_p) * mu + stop_tol * max(1.0, abs(mu)):
+        if mu > 0.0 and max_d <= (1.0 + eps_p) * mu + stop_tol * max(abs(mu), 1e-12):
             halted = True
             w_final = w_full
             break
 
         if mu >= 0.5 * dbar and mu > 0.0:
-            peel_mask = d_sub > (1.0 + eps_p) * mu + stop_tol * max(1.0, abs(mu))
+            peel_mask = d_sub > (1.0 + eps_p) * mu + stop_tol * max(abs(mu), 1e-12)
         else:
             case_b_count += 1
-            peel_mask = d_sub > mu + stop_tol * max(1.0, abs(mu))
+            peel_mask = d_sub > mu + stop_tol * max(abs(mu), 1e-12)
         if not np.any(peel_mask):
             halted = True
             w_final = w_full
